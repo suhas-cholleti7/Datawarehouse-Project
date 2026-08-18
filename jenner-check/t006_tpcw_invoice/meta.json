@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_tpcw_invoice",
+  "source_file": "SAS Files/TPCWinvoice_Code.sas",
+  "source_blob_sha": "ba0e5335ee349ec8a272ed3b438b7d02ece1d5e0",
+  "source_commit": "27fe876e4ae62a0ca25d148218189f586c911c01",
+  "notes": "Parses sale-date strings into calendar/fiscal quarter and year, strips a leading '-' from custID, then uses lag1() to fill a missing discounted flag forward from the previous row of the same invoice. Original infile/outfile pointed at SAS Studio paths under /folders/myfolders/Lab3/; redirected to bundled input/TPCWinvoice.csv. Mock rows built from Cleaned CSV Files - SAS/TPCWinvoice_Clean.csv, re-packed into the raw script's MM/DD/YY input shape."
+}

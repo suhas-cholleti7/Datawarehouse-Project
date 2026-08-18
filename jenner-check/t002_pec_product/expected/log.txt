@@ -1,0 +1,33 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library MYLAB3 assigned path=..
+NOTE: DATA MyLab3.PECProduct
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote MyLab3.PECProduct (5 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MyLab3.PECProduct
+
+
+NOTE: Read 5 rows from MyLab3.PECProduct.
+NOTE: Wrote MyLab3.PECProduct (5 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MyLab3.PECProduct
+
+
+NOTE: Read 5 rows from MyLab3.PECProduct.
+NOTE: Wrote MyLab3.PECProduct (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=MyLab3.PECProduct
+
+NOTE: PROC PRINT completed: 5 observations printed, 7 variables
+NOTE: PROC EXPORT data=MyLab3.PECProduct outfile=PECproduct_Clean.csv
+
+NOTE: Exported 5 rows to PECproduct_Clean.csv.

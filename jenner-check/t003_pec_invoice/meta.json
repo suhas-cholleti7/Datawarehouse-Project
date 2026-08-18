@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_pec_invoice",
+  "source_file": "SAS Files/PECInvoice_Code.sas",
+  "source_blob_sha": "a7084e188f42c73a7c9439b60ceca5f4eb2b3cd5",
+  "source_commit": "27fe876e4ae62a0ca25d148218189f586c911c01",
+  "notes": "Derives calendar/fiscal quarter and fiscal year for both sale and order dates, then rewrites shipMethod typos in place with MODIFY. Original infile/outfile pointed at SAS Studio paths under /folders/myfolders/Lab3/; redirected to bundled input/PECinvoice.csv. Mock rows use MM/DD/YY dates (the script's '/' branch) rather than the ambiguous fixed-width '-' branches, since the raw pre-clean CSV with the author's original date format isn't checked into the repo. Captured run shows MyLab3.PECinvoice's shipMethod values truncated after the MODIFY step even though later values are shorter/equal length to earlier ones on the same variable -- see run log for the observed field widths; flagged separately, not fixed in this bundle."
+}

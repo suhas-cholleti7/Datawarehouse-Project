@@ -1,0 +1,7 @@
+                                                  List of TPCWinvoice
+
+  Obs  invoiceid  custID  prodID  amt  qty  discounted  cal_month  cal_day  cal_year  cal_quarter  fiscal_quarter  fiscal_year
+    1  1          28      81      151  102  0           12         31        8        4            3                8
+    2  2          28      7       294  38               12         31        9        4            3                9
+    3  3          10      79      139  189  0           05         24        7        2            1                7
+    4  4          10      18      189  192              05         24        6        2            1                6

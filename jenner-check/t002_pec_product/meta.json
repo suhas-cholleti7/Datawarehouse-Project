@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_pec_product",
+  "source_file": "SAS Files/PECproduct_Code.sas",
+  "source_blob_sha": "bc53f7236d5ecd13e6eee9e8daa43a025ff5f6cf",
+  "source_commit": "27fe876e4ae62a0ca25d148218189f586c911c01",
+  "notes": "Parses a single semicolon-packed product field into prodid/description/prices/supplier/type columns with quote-stripping and a unitCost/productTypeID swap heuristic. Original infile/outfile pointed at SAS Studio paths under /folders/myfolders/Lab3/; redirected to bundled input/PECproduct.csv. Mock rows built from Cleaned CSV Files - SAS/PECproduct_Clean.csv, re-packed into the raw script's expected semicolon-in-one-field shape (one row deliberately has a blank unitCost to exercise the swap branch, matching row 1 of the repo's own output)."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_pec_customer",
+  "source_file": "SAS Files/PECCustomer_Code.sas",
+  "source_blob_sha": "69904f98a7257994c03ee461be4ad3837962257b",
+  "source_commit": "27fe876e4ae62a0ca25d148218189f586c911c01",
+  "notes": "Cleans a raw PEC customer extract (address/name/custtype normalization, zip padding, addr1/addr2 split). Original infile/outfile pointed at SAS Studio paths under /folders/myfolders/Lab3/; redirected to bundled input/PECcustomer.csv. Mock rows built from the column shapes visible in the repo's own Cleaned CSV Files - SAS/PECcustomer_Clean.csv output; the raw pre-clean CSV isn't checked into the repo."
+}

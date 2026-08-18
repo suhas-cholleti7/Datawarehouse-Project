@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library MYLAB3 assigned path=..
+NOTE: DATA MyLab3.TPCWinvoice
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote MyLab3.TPCWinvoice (4 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MyLab3.TPCWinvoice
+
+
+NOTE: Read 4 rows from MyLab3.TPCWinvoice.
+NOTE: Wrote MyLab3.TPCWinvoice (4 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MyLab3.TPCWinvoice
+
+
+NOTE: Read 4 rows from MyLab3.TPCWinvoice.
+NOTE: Wrote MyLab3.TPCWinvoice (4 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MyLab3.TPCWinvoice
+
+
+NOTE: Read 4 rows from MyLab3.TPCWinvoice.
+NOTE: Wrote MyLab3.TPCWinvoice (4 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=MyLab3.TPCWinvoice
+
+NOTE: PROC PRINT completed: 4 observations printed, 12 variables
+NOTE: PROC EXPORT data=MyLab3.TPCWInvoice outfile=TPCWinvoice_Clean.csv
+
+NOTE: Exported 4 rows to TPCWinvoice_Clean.csv.

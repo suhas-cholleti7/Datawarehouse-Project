@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T00:28:44Z",
+  "_captured_run_id": "r_8343b14fec8442e5b86a332d80234ed1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (5 lines)",
+    "NOTE: Read 5 rows from DATALINES.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 8 variables",
+    "NOTE: Exported 5 rows to TPCWCustomer_Clean.csv."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

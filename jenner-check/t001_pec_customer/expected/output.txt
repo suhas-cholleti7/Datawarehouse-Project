@@ -1,0 +1,8 @@
+                                                  List of PECCustomers
+
+  Obs  custID                      name              city  state    zip          custtype              addr1              addr2
+    1  1       Haynes Incorporated       Moraga            AZ     031    EDUCATION         2920 Auctor Road    Moraga
+    2  2       Rudyard-Knapp Company     Sault Ste. Marie  LA     94298  STATE/LOCAL GOVT  9261 Nulla Street   Sault Ste. Marie
+    3  3       Baxter May Company        Meriden           FL     58328  COMMERCIAL        796 Vel Avenue      Meriden
+    4  4       Maya Brewer Incorporated  Union City        ND     82051  US GOVT           6836 At Drive       P.O. Box 825
+    5  5       Trevino Group             Reno              NV     89501  COMMERCIAL        145 Meadow Avenue   Suite 4

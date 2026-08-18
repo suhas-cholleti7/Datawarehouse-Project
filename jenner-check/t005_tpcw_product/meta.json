@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_tpcw_product",
+  "source_file": "SAS Files/TPCWProduct_Code.sas",
+  "source_blob_sha": "34a2931aa59cc7b42b254ee533c6d07736c033ad",
+  "source_commit": "27fe876e4ae62a0ca25d148218189f586c911c01",
+  "notes": "Splits supplierCity into city/state, renames both, strips quotes, normalizes supplier/product name abbreviations, then PROC SORT NODUPKEY on the full business key. Original infile/outfile pointed at SAS Studio paths under /folders/myfolders/Lab3/; redirected to bundled input/TPCWproduct.csv. Mock rows built from Cleaned CSV Files - SAS/TPCWproduct_Clean.csv, re-packed into the raw script's semicolon-delimited, no-header input shape (firstobs=1)."
+}
