@@ -1,0 +1,36 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library MYLAB3 assigned path=..
+NOTE: DATA MyLab3.PECinvoice
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote MyLab3.PECinvoice (5 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MyLab3.PECinvoice
+
+
+NOTE: Read 5 rows from MyLab3.PECinvoice.
+NOTE: Wrote MyLab3.PECinvoice (5 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MyLab3.PECinvoice
+
+
+NOTE: Read 5 rows from MyLab3.PECinvoice.
+NOTE: Wrote MyLab3.PECinvoice (5 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA MyLab3.PECinvoice
+
+NOTE: The data set MYLAB3.PECINVOICE has been updated. There were 5 observations rewritten, 0 observations added and 0 observations deleted.
+NOTE: PROC PRINT data=MyLab3.PECinvoice
+
+NOTE: PROC PRINT completed: 5 observations printed, 22 variables
+NOTE: PROC EXPORT data=MyLab3.PECinvoice outfile=PECinvoice_Clean.csv
+
+NOTE: Exported 5 rows to PECinvoice_Clean.csv.

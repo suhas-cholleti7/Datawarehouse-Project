@@ -1,0 +1,8 @@
+                                                  List of TPCWCustomer
+
+  Obs  custID            city  state    zip       custtype             name                  addr1         addr2
+    1  1       Hawaii          88440  State  Local US Govt  Beverly Equip.   7581 Quisque Street    Bloomington
+    2  2       South Carolina  82126  State  Local US Govt  Clio-Hutchinson  1257 Ac Avenue         Butler
+    3  3       Kentucky        53141  Comm   Commercial     YuliChem         6440 Amet Street       Laguna Woods
+    4  4       DC              34440  Edu    Education      Austin Burns     2041 Venenatis Avenue  Alexandria
+    5  5       Nevada          89501  Govt   US Govt        Harmon Traders   318 Fringilla Street   Reno

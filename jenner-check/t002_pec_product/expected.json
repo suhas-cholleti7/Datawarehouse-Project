@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T00:28:44Z",
+  "_captured_run_id": "r_d0086253d7134f84a5a6649eb3479aba",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (5 lines)",
+    "NOTE: Read 5 rows from DATALINES.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 7 variables",
+    "NOTE: Exported 5 rows to PECproduct_Clean.csv."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

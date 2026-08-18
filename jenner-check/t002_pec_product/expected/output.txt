@@ -1,0 +1,8 @@
+                                                   List of PECProduct
+
+  Obs  prodid                        prodDescription  price1  price2  unitCost  supplierName  productTypeID
+    1  1       Enumerator Polishing Equipment         164.97  142.53  120.10    PEC           3
+    2  2       Planetesimal Manufacturing Equipment   347.28  307     280.55    PEC           2
+    3  3       Tailor Jacks                           509.78  429.74  399.66    TPC West      15
+    4  4       Miniaturizing Manufacturing Equipment  456.24  379.59  350.10    PEC           2
+    5  5       Countersunk Fasteners                  88.10   79.99             33            PEC

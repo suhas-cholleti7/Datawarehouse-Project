@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_tpcw_customer",
+  "source_file": "SAS Files/TPCCustomer_Code.sas",
+  "source_blob_sha": "498196d3b9ba8fe6ddf5d32000597fb5cc258c62",
+  "source_commit": "27fe876e4ae62a0ca25d148218189f586c911c01",
+  "notes": "Cleans a raw TPCW customer extract: shifts columns to their intended names, normalizes address/name/custtype abbreviations via chained tranwrd calls, and splits address into addr1/addr2. Original infile/outfile pointed at SAS Studio paths under /folders/myfolders/Lab3/; redirected to bundled input/TPCWcustomer.csv. Mock rows built from the column shapes in the repo's own Cleaned CSV Files - SAS/TPCWCustomer_Clean.csv; the raw pre-clean CSV isn't checked into the repo."
+}

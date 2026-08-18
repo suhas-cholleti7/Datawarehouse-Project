@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T00:28:44Z",
+  "_captured_run_id": "r_358bf84675884fd6b7d1c365037baa51",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (5 lines)",
+    "NOTE: Read 5 rows from DATALINES.",
+    "NOTE: The data set MYLAB3.PECINVOICE has been updated. There were 5 observations rewritten, 0 observations added and 0 observations deleted.",
+    "NOTE: Exported 5 rows to PECinvoice_Clean.csv."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+                                                  List of TPCWproduct
+
+  Obs  productID                      productName  price1  price2  unitCost                            supplierName          supplierAttn         supplierAddress  supplierZipcode  productTypeID  supplierCity  supplierState
+    1  56         Allis Polishing Equipment        201.77  176.35  160.48    American General Ventures Incorporated   Kimberly Yarborough  1616 Goggles Avenue     67579            3              Sterling      KS
+    2  72         Anthem Tray Supplies             134.92  112.39  109.02    Fedders Corporation                      Virgil Hubert        7844 Carelessly Street  98366            8              Overlook      WA
+    3  5          Automobiles Fillers              283.83  227.63  218.52    American General Ventures Incorporated   Kimberly Yarborough  1616 Goggles Avenue     67579            12             Sterling      KS
+    4  24         Bandage Manufacturing Equipment  298.00  267.01  253.66    Sinclair Broadcast Group Incorporated    Carla Shelby         6037 Ecuadorian Street  49236            2              Clinton       MI
